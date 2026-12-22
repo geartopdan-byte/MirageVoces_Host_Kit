@@ -1,0 +1,19 @@
+# Нормализация переводов строк: в репозитории — LF, в рабочей копии на Windows — CRLF для скриптов.
+# Это убирает «шум» в diff-ах и предупреждения git при коммитах с разных машин.
+* text=auto
+
+# Windows-скрипты: в рабочей копии строго CRLF (cmd.exe так надёжнее)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Двоичные файлы — не трогать
+*.exe binary
+*.dll binary
+*.pdb binary
+*.opus binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.png binary
+*.ico binary

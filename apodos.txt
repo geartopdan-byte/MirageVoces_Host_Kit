@@ -1,0 +1,19 @@
+# APODOS DEL GRUPO / ПРОЗВИЩА ГРУППЫ
+#
+# Una persona por linea:   NombreDeSteam: apodo1, apodo2, apodo3
+# Формат: SteamНик: прозвище1, прозвище2  (одна строка — один игрок)
+#
+# - A la izquierda, su nombre de Steam TAL CUAL sale en el juego.
+# - A la derecha, como le llamais de verdad, separado por comas.
+# - Sirve para:
+#     1. Saber de quien hablais ("¿Ana, donde estas?" -> AnaXP) para responder con su voz.
+#     2. Apartar las frases que nombran a alguien que no esta jugando.
+#     3. Que Whisper escriba bien vuestros nombres (diccionario).
+#     4. Las carpetas de Mirage/Importar pueden llamarse con cualquiera de sus apodos.
+# - Las lineas que empiezan por # no cuentan. Las mayusculas y las tildes dan igual.
+# - Tambien tu: pon tu nombre de Steam y como te llaman.
+#
+# Ejemplos / примеры (borra el # del principio para usarlos / убери # чтобы включить):
+# AnaXP: Ana, Anita
+# xX_Leo_Xx: Leo, Leonardo
+# MyNickname: Ваня, Ванек

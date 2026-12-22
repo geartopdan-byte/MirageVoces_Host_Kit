@@ -1,0 +1,23 @@
+# ==== Lo que crea cada uno al usarlo (no se sube a GitHub) ====
+# Datos personales / большие папки, создаваемые игрой и китом:
+Mirage/
+Centralizado/
+Отчет/
+Importar/
+
+# Backups, logs y temporales
+*.bak
+*.bak_*
+*.backup_*
+*.log
+*.log.old
+*.pyc
+__pycache__/
+
+# Entorno de desarrollo y compilacion
+.venv/
+build/
+dist/
+
+# Configuracion personal (carpeta_juego, mi_nombre_steam...):
+config.local.json
